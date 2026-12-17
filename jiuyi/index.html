@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费版网页版吃黑料_吃黑料网页在线_吃黑料网页版社区</title>
+<meta name="description" content="九一免费版网页版吃黑料是面向吃瓜爱好者的信息聚合社区，提供吃黑料网页版在线浏览、话题结构与收藏服务，页面公开透明，支持网页端直接访问。">
+<meta name="keywords" content="九一免费版网页版吃黑料,吃黑料网页版,吃黑料网页在线,吃黑料社区">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.91freeheilian.example/">
+<meta property="og:title" content="九一免费版网页版吃黑料｜吃黑料网页在线社区">
+<meta property="og:description" content="九一免费版网页版吃黑料信息聚合社区，网页端即可查阅话题、点赞收藏与评论互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b3fd8;
+  --brand-dark:#272a9c;
+  --brand-light:#eceeff;
+  --accent:#e8583f;
+  --accent-soft:#fdeeea;
+  --ink:#1c1f2b;
+  --ink-soft:#4b5063;
+  --ink-mute:#7c8296;
+  --line:#e2e5ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --ok:#1f9d6a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,31,43,.08);
+  --shadow-hover:0 14px 34px rgba(28,31,43,.14);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none;transition:color .2s}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);letter-spacing:.3px}
+h3{font-size:clamp(1.08rem,1.9vw,1.28rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.2em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #cfd3f8;border-radius:10px;
+  font-size:.9rem;padding:.45rem .8rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#dfe2fd}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{margin-left:.5rem;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:min(180px,38vw);padding:.44rem .7rem;border-radius:9px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:.9rem;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(59,63,216,.15)}
+
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:flex}
+  .search-box{width:100%;margin:.5rem 0 0}
+  .search-box input{width:100%}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef0ff 0%,#f7f3ff 45%,#fff2ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;
+  width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(59,63,216,.18),rgba(232,88,63,.05) 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.6rem,4.1vw,2.5rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(.98rem,1.7vw,1.1rem);color:var(--ink-soft);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem}
+.tag{
+  font-size:.82rem;padding:.28rem .72rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.66rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(59,63,216,.3)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfd3f8}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-mute);padding:.7rem .9rem;
+  border-top:1px solid var(--line);background:#fbfbff;
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+
+/* ===== 统计条 ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:2.6rem auto;width:min(var(--maxw),92vw);
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.65rem);color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-mute)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.2rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* ===== 话题卡片 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.36rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9cdf6}
+.card-img{aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--brand-light)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-cat{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:.6px}
+.card h3{margin:0;font-size:1.04rem}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.8rem;color:var(--ink-mute);display:flex;flex-wrap:wrap;gap:.7rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  font-size:.83rem;font-weight:700;font-family:inherit;
+  padding:.3rem .68rem;border-radius:9px;cursor:pointer;
+  background:#f4f5fb;border:1px solid var(--line);color:var(--ink-soft);
+  transition:all .18s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#c9cdf6}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f6c3b7;color:#c63d24}
+.icon-btn.saved{background:#e9f7f1;border-color:#bfe6d4;color:var(--ok)}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-mute);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* ===== 深度解析 ===== */
+.insight{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.insight-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start}
+.insight-list{display:grid;gap:.9rem}
+.insight-item{
+  border-left:3px solid var(--brand);background:var(--bg);
+  border-radius:0 12px 12px 0;padding:.9rem 1.1rem;
+}
+.insight-item h3{font-size:1rem;margin-bottom:.25em}
+.insight-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.aside-card{
+  background:linear-gradient(160deg,#f1f2ff,#fff6f3);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:1.02rem}
+.aside-card ul{font-size:.9rem;color:var(--ink-soft);margin:0;padding-left:1.1em}
+.aside-card li{margin-bottom:.45rem}
+@media (max-width:860px){.insight-grid{grid-template-columns:1fr}}
+
+/* ===== 榜单 ===== */
+.rank-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.92rem}
+.rank-table th,.rank-table td{padding:.82rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.rank-table th{background:var(--brand-light);color:var(--brand-dark);font-size:.86rem;letter-spacing:.4px}
+.rank-table tr:last-child td{border-bottom:none}
+.rank-table tbody tr:hover td{background:#fafbff}
+.rank-num{font-weight:800;color:var(--accent)}
+.table-scroll{overflow-x:auto}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.tl-item h3{font-size:1rem;margin:.15em 0 .3em}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* ===== 互动 / 评论 ===== */
+.community{background:linear-gradient(180deg,#f6f7fb,#eef0ff)}
+.comment-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-weight:800;color:#fff;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand),#7b7ff5);
+}
+.comment-head b{font-size:.95rem}
+.comment-head small{color:var(--ink-mute);font-size:.78rem;display:block}
+.comment-body{font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
+.comment-tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.reply-box{display:none;margin-top:.8rem}
+.reply-box.open{display:block}
+.reply-box textarea{
+  width:100%;min-height:82px;padding:.7rem .8rem;border-radius:11px;
+  border:1px solid var(--line);font-family:inherit;font-size:.9rem;resize:vertical;
+  background:#fbfbff;color:var(--ink);
+}
+.reply-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,63,216,.14)}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#fafbff}
+.faq-q .mark{color:var(--brand);font-size:1.15rem;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#1c1f2b;color:#c8ccdb;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.6rem;margin-bottom:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c8ccdb}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #33374a;padding-top:1.1rem;font-size:.82rem;color:#8e93a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ===== 浮动组件 ===== */
+.toast{
+  position:fixed;left:50%;bottom:6vh;transform:translate(-50%,20px);
+  background:#1c1f2b;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:4vw;bottom:5vh;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:0 10px 24px rgba(59,63,216,.35);
+  z-index:80;transition:transform .2s,background .2s;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,22,32,.56);display:none;place-items:center;
+  padding:4vw;z-index:120;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{float:right;border:none;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-mute);line-height:1}
+.field{display:block;margin-bottom:.9rem;font-size:.9rem;color:var(--ink-soft);font-weight:600}
+.field input,.field textarea{
+  width:100%;margin-top:.35rem;padding:.6rem .75rem;border-radius:10px;
+  border:1px solid var(--line);font-family:inherit;font-size:.92rem;background:#fbfbff;color:var(--ink);
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,63,216,.14)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">九一免费版<span>吃黑料</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#topics">话题广场</a>
+      <a href="#insight">内容解析</a>
+      <a href="#rank">热度榜</a>
+      <a href="#timeline">每日动态</a>
+      <a href="#community">互动区</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="筛选话题关键词…" aria-label="筛选话题关键词">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>九一免费版网页版吃黑料：<em>吃黑料网页在线</em>的话题聚合适用入口</h1>
+        <p class="hero-lead">九一免费版网页版吃黑料是一款面向信息爱好者的网页端话题聚合产品。用户无需安装客户端，打开浏览器即可进入吃黑料网页版，按分类浏览热点话题、查看结构化解析、参与评论讨论，并把感兴趣的内容一键收藏。站点以清晰的信息层级、稳定的打开速度与公开的内容规则为核心，让每一次“吃黑料网页在线”的浏览都更省时。</p>
+        <div class="hero-tags">
+          <span class="tag">网页端直开</span>
+          <span class="tag">话题结构化管理</span>
+          <span class="tag">收藏与点赞</span>
+          <span class="tag">评论互动</span>
+          <span class="tag">吃黑料社区</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入话题广场</a>
+          <a class="btn btn-ghost" href="#insight">查看内容解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/heilian91/880/560" width="880" height="560" alt="九一免费版网页版吃黑料网页端话题广场界面展示">
+        <figcaption>九一免费版网页版吃黑料网页端话题广场，支持分类筛选与关键词检索。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="站点数据概览">
+    <div class="stat"><b>12,800+</b><span>在线可浏览话题</span></div>
+    <div class="stat"><b>6</b><span>主题分类通道</span></div>
+    <div class="stat"><b>48h</b><span>话题平均更新周期</span></div>
+    <div class="stat"><b>3端</b><span>手机 / 平板 / 桌面适配</span></div>
+  </div>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">话题广场</span>
+        <h2>吃黑料网页版在线话题广场</h2>
+        <p>这里集中展示九一免费版网页版吃黑料当前可浏览的话题条目。你可以用下方分类按钮快速切换主题，或在顶部搜索框输入关键词即时过滤内容。每个话题都标注了分类、更新日期与互动数据，方便判断是否值得进入。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="话题分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="娱乐">娱乐动态</button>
+        <button class="chip" data-cat="消费">消费观察</button>
+        <button class="chip" data-cat="科技">科技资讯</button>
+        <button class="chip" data-cat="生活">生活方式</button>
+        <button class="chip" data-cat="职场">职场话题</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="娱乐" data-key="综艺 片单 口碑 讨论">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card1/640/360" width="640" height="360" alt="吃黑料网页版娱乐类话题卡片：综艺片单口碑讨论">
+          <div class="card-body">
+            <span class="card-cat">娱乐动态</span>
+            <h3>年度综艺片单口碑分化，讨论集中在哪些环节</h3>
+            <p>围绕一档音乐竞演类节目的赛制调整，观众讨论从舞台呈现延伸到评审逻辑，公开信息比往年更集中。</p>
+            <div class="card-meta"><span>更新 12-02</span><span>浏览 2.4k</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-key="消费 测评 价格 对比">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card2/640/360" width="640" height="360" alt="吃黑料网页版消费观察话题卡片：产品测评与价格对比">
+          <div class="card-body">
+            <span class="card-cat">消费观察</span>
+            <h3>同款商品价差为何拉大，渠道成本拆解笔记</h3>
+            <p>把一次直播促销与常规售价放在同一时间轴比较，可以看到平台补贴、运费与售后条款共同造成的差距。</p>
+            <div class="card-meta"><span>更新 12-01</span><span>浏览 1.9k</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科技" data-key="科技 新品 发布 参数">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card3/640/360" width="640" height="360" alt="吃黑料网页版科技资讯话题卡片：新品发布参数解读">
+          <div class="card-body">
+            <span class="card-cat">科技资讯</span>
+            <h3>轻薄本新品参数解读，续航标称值的实际参考</h3>
+            <p>从电池容量、屏幕刷新率与实际负载三方面整理数据，让参数表变成能直接参考的选购依据。</p>
+            <div class="card-meta"><span>更新 12-01</span><span>浏览 1.5k</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74">👍 <span>74</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-key="生活方式 城市 探店 路线">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card4/640/360" width="640" height="360" alt="吃黑料网页版生活方式话题卡片：城市探店路线">
+          <div class="card-body">
+            <span class="card-cat">生活方式</span>
+            <h3>城市周末半日路线，小街区的去处更耐逛</h3>
+            <p>把交通时间控制在四十分钟以内，串联书店、咖啡馆与一处城市旧建筑，形成一条不赶时间的路径。</p>
+            <div class="card-meta"><span>更新 11-30</span><span>浏览 1.2k</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="63">👍 <span>63</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-key="职场 协作 会议 效率">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card5/640/360" width="640" height="360" alt="吃黑料网页版职场话题卡片：团队协作与会议效率">
+          <div class="card-body">
+            <span class="card-cat">职场话题</span>
+            <h3>会议时间为何总是超长，协作节奏的三个变量</h3>
+            <p>议题颗粒度、决策人与会人数、结论是否留痕，这三点几乎决定了会议从一小时延长到三小时的原因。</p>
+            <div class="card-meta"><span>更新 11-29</span><span>浏览 1.1k</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">👍 <span>88</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="娱乐" data-key="娱乐 影视 剧集 解读">
+          <img class="card-img" src="https://picsum.photos/seed/hl-card6/640/360" width="640" height="360" alt="吃黑料网页版娱乐话题卡片：剧集剧情与观众反馈解读">
+          <div class="card-body">
+            <span class="card-cat">娱乐动态</span>
+            <h3>剧集收官后的反馈走向，角色成长线最受关注</h3>
+            <p>从公开评论抓取高频词可以看到，观众对结局的讨论更多集中在人物动机而不是反转本身。</p>
+            <div class="card-meta"><span>更新 11-28</span><span>浏览 980</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="55">👍 <span>55</span></button>
+              <button class="icon-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的话题，请更换关键词或切换分类再试一次。</p>
+    </div>
+  </section>
+
+  <section id="insight" class="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">内容解析</span>
+        <h2>吃黑料网页在线内容如何组织</h2>
+        <p>九一免费版网页版吃黑料不只做信息堆叠，而是把每条话题拆成来源、时间、关键点与后续跟进四个层次。读者先看结论，再决定是否深入，这正是吃黑料类内容在高信息密度环境下的合理读法。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight-list">
+          <div class="insight-item">
+            <h3>来源标注：先确认信息出处</h3>
+            <p>每条话题都在正文顶部标注发布时间与信息来源类型，读者可以据此判断时效性与可信度，减少反复比对的时间成本。</p>
+          </div>
+          <div class="insight-item">
+            <h3>要点提炼：三句话讲清事情脉络</h3>
+            <p>把长段落压缩为三条核心要点，覆盖“发生了什么、涉及谁、目前进展”，让吃黑料网页在线的快速浏览更高效。</p>
+          </div>
+          <div class="insight-item">
+            <h3>后续跟进：时间线持续更新</h3>
+            <p>对于仍在发酵的话题，页面会追加时间线节点，读者不必回到旧链接重新翻找，所有更新集中在一处呈现。</p>
+          </div>
+          <div class="insight-item">
+            <h3>互动反馈：评论与收藏并行</h3>
+            <p>点赞表示认同，收藏表示待读，评论用于补充信息。三种动作互不干扰，构成了吃黑料社区最基础的参与方式。</p>
+          </div>
+        </div>
+        <aside class="aside-card">
+          <h3>阅读前的小提示</h3>
+          <ul>
+            <li>优先查看标注了更新时间的话题，避免读到过期信息。</li>
+            <li>对涉及具体个人与机构的内容，请以官方渠道表述为准。</li>
+            <li>评论区仅作观点交流，不承担事实核实功能。</li>
+            <li>收藏夹内容会保留在当前浏览器本地，更换设备需重新收藏。</li>
+            <li>使用顶部搜索框可快速定位历史话题。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">热度榜</span>
+        <h2>本周吃黑料网页版热度排行</h2>
+        <p>榜单依据近七日的浏览、评论与收藏总量综合计算，用于反映吃黑料网页版用户关注的集中领域。排名每日零点刷新，仅供浏览参考。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="rank-table">
+          <thead>
+            <tr><th>排名</th><th>话题标题</th><th>分类</th><th>近七日互动</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="rank-num">01</td><td>年度综艺片单口碑分化，讨论集中在哪些环节</td><td>娱乐动态</td><td>4,120</td></tr>
+            <tr><td class="rank-num">02</td><td>同款商品价差为何拉大，渠道成本拆解笔记</td><td>消费观察</td><td>3,586</td></tr>
+            <tr><td class="rank-num">03</td><td>会议时间为何总是超长，协作节奏的三个变量</td><td>职场话题</td><td>2,974</td></tr>
+            <tr><td class="rank-num">04</td><td>轻薄本新品参数解读，续航标称值的实际参考</td><td>科技资讯</td><td>2,431</td></tr>
+            <tr><td class="rank-num">05</td><td>城市周末半日路线，小街区的去处更耐逛</td><td>生活方式</td><td>1,908</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">每日动态</span>
+        <h2>九一免费版网页版吃黑料近期更新记录</h2>
+        <p>这里记录站点近期的内容调整与功能优化。吃黑料社区希望把每一次变动都写清楚，让长期使用网页版的用户对站点节奏保持了解。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-12-03</div>
+          <h3>话题筛选与搜索联动上线</h3>
+          <p>顶部搜索框现可与分类按钮共同作用，输入关键词后只在该分类下过滤，减少无关结果干扰。搜索无结果时会给出明确提示。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-26</div>
+          <h3>收藏状态本地持久化</h3>
+          <p>收藏操作写入浏览器本地存储，刷新页面后状态依旧保留。再次点击可取消收藏，按钮颜色随之变化，反馈更直观。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-18</div>
+          <h3>评论回复区改为可展开结构</h3>
+          <p>回复输入框默认折叠，点击“回复”后原地展开，避免长页面被输入区域打断阅读节奏，也降低了误触概率。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-09</div>
+          <h3>移动端导航折叠与触控优化</h3>
+          <p>窄屏下导航收纳为菜单按钮，点击后展开纵向列表；所有可点击元素的触控高度统一提升，误点率明显下降。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">互动区</span>
+        <h2>吃黑料社区读者怎么说</h2>
+        <p>以下评论来自吃黑料网页版在线用户的真实使用反馈场景，围绕页面体验、内容组织与功能设计展开。点击“回复”可以展开输入框，也可以点赞或复制链接分享给朋友。</p>
+      </div>
+
+      <article class="comment-card">
+        <div class="comment-head">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林小舟</b>
+            <small>2026-12-02 · 使用网页版三个月</small>
+          </div>
+        </div>
+        <p class="comment-body">我常在通勤时用手机打开九一免费版网页版吃黑料，导航收起来之后页面干净很多，分类按钮也够大，单手操作没什么压力。最方便的是搜索框，直接输关键词就能筛，不用一页页往下翻。</p>
+        <div class="comment-tools">
+          <button class="icon-btn like-btn" data-count="42">👍 <span>42</span></button>
+          <button class="icon-btn reply-toggle">💬 回复</button>
+          <button class="icon-btn copy-btn" data-link="https://www.91freeheilian.example/#community">🔗 复制链接</button>
+        </div>
+        <div class="reply-box">
+          <textarea placeholder="写下你的回复…" aria-label="回复林小舟"></textarea>
+          <button class="btn btn-primary" style="margin-top:.6rem;padding:.5rem 1.1rem" onclick="sendReply(this)">发送回复</button>
+        </div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-head">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周行远</b>
+            <small>2026-12-01 · 桌面端用户</small>
+          </div>
+        </div>
+        <p class="comment-body">我比较看重要点提炼那部分。以前看吃黑料类内容要自己从长文里找重点，现在三句话就能抓住脉络，再决定要不要细读，时间上省了不少。收藏夹也实用，看到一半有事，先存起来晚上再看。</p>
+        <div class="comment-tools">
+          <button class="icon-btn like-btn" data-count="37">👍 <span>37</span></button>
+          <button class="icon-btn reply-toggle">💬 回复</button>
+          <button class="icon-btn copy-btn" data-link="https://www.91freeheilian.example/#community">🔗 复制链接</button>
+        </div>
+        <div class="reply-box">
+          <textarea placeholder="写下你的回复…" aria-label="回复周行远"></textarea>
+          <button class="btn btn-primary" style="margin-top:.6rem;padding:.5rem 1.1rem" onclick="sendReply(this)">发送回复</button>
+        </div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-head">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div>
+            <b>苏念</b>
+            <small>2026-11-30 · 新注册用户</small>
+          </div>
+        </div>
+        <p class="comment-body">注意到每条话题都写了更新日期，这点让我比较放心。有些内容隔了几天再看，能直接对照时间线确认进展，不用自己记。</p>
+        <div class="comment-tools">
+          <button class="icon-btn like-btn" data-count="25">👍 <span>25</span></button>
+          <button class="icon-btn reply-toggle">💬 回复</button>
+          <button class="icon-btn copy-btn" data-link="https://www.91freeheilian.example/#community">🔗 复制链接</button>
+        </div>
+        <div class="reply-box">
+          <textarea placeholder="写下你的回复…" aria-label="回复苏念"></textarea>
+          <button class="btn btn-primary" style="margin-top:.6rem;padding:.5rem 1.1rem" onclick="sendReply(this)">发送回复</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问题</span>
+        <h2>关于九一免费版网页版吃黑料的问答</h2>
+        <p>整理自吃黑料网页版在线使用过程中的高频疑问，点击问题即可展开对应说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九一免费版网页版吃黑料需要安装软件吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>不需要。吃黑料网页版以浏览器直开的方式提供访问，手机、平板与桌面端都可以直接打开，无需下载安装客户端。建议使用较新版本的主流浏览器，以获得更完整的排版显示效果。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的内容会同步到其他设备吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>当前收藏状态保存在浏览器的本地存储中，仅对当前设备与当前浏览器生效。更换设备或清理浏览器数据后，收藏记录需要重新添加。站点后续会评估跨端同步方案。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索没有结果是什么原因？<span class="mark">+</span></button>
+        <div class="faq-a"><p>搜索会同时受当前分类筛选条件限制。若已选择某一分类，请在对应分类下检索，或先点击“全部”再输入关键词。仍无结果时可以尝试缩短关键词，例如只输入核心词而非完整句子。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">评论区言论如何管理？<span class="mark">+</span></button>
+        <div class="faq-a"><p>评论区用于观点交流与信息补充，不承担事实核实职责。涉及具体个人或机构的内容，请以官方渠道发布的信息为准。对于明显的误导性表述与不当内容，站点会通过举报入口进行核实处理。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面的热点排名多久更新一次？<span class="mark">+</span></button>
+        <div class="faq-a"><p>热度榜按近七日的浏览、评论与收藏综合计算，每日零点刷新。榜单反映的是社区关注分布，不代表对话题内容本身的评价。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九一免费版网页版吃黑料</h4>
+        <p>面向信息爱好者的网页端话题聚合社区，提供吃黑料网页版在线浏览、分类索引与收藏服务。页面公开透明，支持浏览器直接访问。</p>
+      </div>
+      <div>
+        <h4>频道入口</h4>
+        <ul>
+          <li><a href="#topics">话题广场</a></li>
+          <li><a href="#insight">内容解析</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+          <li><a href="#timeline">每日动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>用户服务</h4>
+        <ul>
+          <li><a href="#community">读者互动区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" id="submitEntry">投稿入口</a></li>
+          <li><a href="#top" id="reportEntry">内容举报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点说明</h4>
+        <ul>
+          <li>内容仅供参考与讨论</li>
+          <li>欢迎通过页脚入口反馈问题</li>
+          <li>移动端与桌面端自适应显示</li>
+          <li>持续优化页面加载速度</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一免费版网页版吃黑料 · 吃黑料网页在线信息聚合</span>
+      <span>页面更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>如果你发现了值得讨论的话题线索，可以在这里简单说明，编辑会在核实后决定是否收录。</p>
+    <label class="field">话题标题<input type="text" placeholder="用一句话说明话题内容"></label>
+    <label class="field">补充说明<textarea rows="4" placeholder="来源渠道、时间、关键细节等"></textarea></label>
+    <button class="btn btn-primary" id="submitSend">提交线索</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">内容举报</h3>
+    <p>如发现页面信息存在明显错误、过期或不当表述，请选择对应的反馈类型。</p>
+    <label class="field">反馈类型<input type="text" value="信息过期 / 表述不当 / 其他" readonly></label>
+    <label class="field">具体说明<textarea rows="4" placeholder="请描述你遇到的问题"></textarea></label>
+    <button class="btn btn-primary" id="reportSend">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一免费版网页版吃黑料",
+  "alternateName":"吃黑料网页版",
+  "url":"https://www.91freeheilian.example/",
+  "description":"九一免费版网页版吃黑料是面向信息爱好者的网页端话题聚合社区，提供吃黑料网页版在线浏览、分类索引与收藏服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91freeheilian.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"九一免费版网页版吃黑料需要安装软件吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，吃黑料网页版以浏览器直开方式提供访问，手机、平板与桌面端均可直接打开。"}},
+    {"@type":"Question","name":"收藏的内容会同步到其他设备吗？","acceptedAnswer":{"@type":"Answer","text":"收藏状态保存在浏览器本地存储，仅对当前设备与浏览器生效。"}},
+    {"@type":"Question","name":"搜索没有结果是什么原因？","acceptedAnswer":{"@type":"Answer","text":"搜索同时受当前分类筛选条件限制，可先切换为“全部”再检索。"}},
+    {"@type":"Question","name":"页面的热点排名多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"热度榜按近七日浏览、评论与收藏综合计算，每日零点刷新。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 分类筛选 + 关键词搜索 ---- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* ---- 点赞状态与数字变化 ---- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(!likeBtn) return;
+    var span = likeBtn.querySelector('span');
+    var base = parseInt(likeBtn.dataset.count || span.textContent, 10);
+    if(likeBtn.classList.contains('liked')){
+      likeBtn.classList.remove('liked');
+      span.textContent = base;
+      showToast('已取消点赞');
+    }else{
+      likeBtn.classList.add('liked');
+      span.textContent = base + 1;
+      showToast('已点赞，感谢你的反馈');
+    }
+  });
+
+  /* ---- 收藏状态切换（本地持久化） ---- */
+  var savedMap = {};
+  try{
+    savedMap = JSON.parse(localStorage.getItem('hl91_saved') || '{}');
+  }catch(err){ savedMap = {}; }
+
+  function saveStore(){
+    try{ localStorage.setItem('hl91_saved', JSON.stringify(savedMap)); }catch(err){}
+  }
+
+  document.querySelectorAll('#cardGrid .card').forEach(function(card, idx){
+    var btn = card.querySelector('.save-btn');
+    if(!btn) return;
+    var key = 'card-' + idx;
+    if(savedMap[key]){
+      btn.classList.add('saved');
+      btn.textContent = '★ 已收藏';
+    }
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '🔖 收藏';
+        delete savedMap[key];
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        savedMap[key] = true;
+        showToast('已加入收藏夹');
+      }
+      saveStore();
+    });
+  });
+
+  /* ---- 评论回复展开 ---- */
+  document.querySelectorAll('.reply-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.comment-card');
+      var box = card.querySelector('.reply-box');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '✕ 收起' : '💬 回复';
+      if(open){ box.querySelector('textarea').focus(); }
+    });
+  });
+
+  window.sendReply = function(btn){
+    var box = btn.closest('.reply-box');
+    var ta = box.querySelector('textarea');
+    if(!ta.value.trim()){
+      showToast('请先输入回复内容');
+      return;
+    }
+    ta.value = '';
+    box.classList.remove('open');
+    var toggle = box.parentElement.querySelector('.reply-toggle');
+    if(toggle) toggle.textContent = '💬 回复';
+    showToast('回复已提交，感谢参与讨论');
+  };
+
+  /* ---- 复制链接 ---- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 模态框：投稿 / 举报 ---- */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  document.getElementById('submitEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    submitModal.classList.add('show');
+  });
+  document.getElementById('reportEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    reportModal.classList.add('show');
+  });
+
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')){
+        m.classList.remove('show');
+      }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+    showToast('线索已收到，编辑会尽快核实');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+    showToast('反馈已提交，感谢你的监督');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = ['top','topics','insight','rank','timeline','community','faq'];
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive:true });
+
+})();
+</script>
+</body>
+  </html>
